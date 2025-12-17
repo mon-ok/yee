@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 function copyToClipboard() {
-    const contractText = "contractaddressplaceholder";
+    const contractText = "3bPfgjyRYEiXaBBv6rYGexGZpJByH3Hwh2w287k6pump";
     navigator.clipboard.writeText(contractText).then(function() {
         const copiedMessage = document.getElementById('copied-message');
         copiedMessage.style.display = 'block';
